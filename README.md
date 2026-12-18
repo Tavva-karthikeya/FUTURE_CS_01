@@ -1,6 +1,7 @@
 # FUTURE_CS_01 – Vulnerability Assessment Report (Task 1)
 
-Future Interns Cyber Security Internship, Task 1
+Future Interns Cyber Security Internship, 
+Task 1
 Author: Tavva Karthikeya
 
 ## Website tested
@@ -37,7 +38,6 @@ Main findings: nginx version with known vulnerabilities (High, version-based and
 ## Repository contents
 - `Vulnerability Assessment Report.pdf`: final report
 - `01_nmap_scan.png`, `02_http_headers.png`, `03_zap_alerts.png`: evidence screenshots
-- `evidence/`: raw tool output (Nmap results, HTTP headers, ZAP report)
-
+- `nmap_dvwa.txt`, `headers_dvwa.txt`, `zap_report.pdf`: raw tool output (Nmap results, HTTP headers, ZAP report)
 ## Note
 This was a lab target. The High finding is based on the version number only, so it should be confirmed before being treated as exploitable.
